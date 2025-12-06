@@ -1,0 +1,5 @@
+venv/
+vocab.pkl
+best_model.pt
+best_model_improved.pt
+glove.6B.100d.txt
